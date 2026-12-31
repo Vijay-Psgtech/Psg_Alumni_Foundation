@@ -100,7 +100,7 @@ const Banner = () => {
           font-family: 'Playfair Display', serif;
           font-size: clamp(54px, 9.5vw, 110px);
           font-weight: 800;
-          line-height: 0.93;
+          line-height: 0.80;
           letter-spacing: -0.025em;
           margin-bottom: 36px;
           color: #fff;
@@ -111,6 +111,8 @@ const Banner = () => {
           -webkit-background-clip: text; -webkit-text-fill-color: transparent;
           animation: gold-shimmer 5s linear infinite;
           display: block;
+          line-height: 1.15;
+          margin: 0.06em 0;
         }
         @keyframes gold-shimmer {
           0% { background-position: 220% 0; }
